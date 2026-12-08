@@ -1,0 +1,16 @@
+{
+  "name": "primeiro-projeto",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "gabriel",
+  "type": "commonjs",
+  "main": "inicio.js",
+  "scripts": {
+    "start": "ts-node ./inicio.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
