@@ -5,12 +5,13 @@
   "license": "ISC",
   "author": "gabriel",
   "type": "commonjs",
-  "main": "inicio.js",
+  "main": "server.ts",
   "scripts": {
-    "start": "ts-node ./inicio.ts"
+    "start": "node --env-file=.env --import=tsx --watch ./src/server.ts"
   },
   "devDependencies": {
-    "ts-node": "^10.9.2",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3"
   }
 }
