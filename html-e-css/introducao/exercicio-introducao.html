@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Introdução ao HTML 5, suas principais tags e referências de estudo.">
+    <title>Estudo sobre HTML 5</title>
+</head>
+<body>
+    <header>
+        <h1 id="topo">Estudo sobre HTML 5</h1>
+        <p>Uma página para compreender a origem da internet, o surgimento do HTML e suas principais tags.</p>
+        <hr>
+
+        <nav aria-label="Índice da página">
+            <h2>Índice</h2>
+            <ol>
+                <li><a href="#introducao">Introdução</a></li>
+                <li><a href="#conteudo">Conteúdo e principais tags</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+                <li><a href="#referencias">Referências para estudar HTML</a></li>
+            </ol>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <section id="introducao">
+                <h2>Introdução</h2>
+
+                <h3>Como a internet surgiu</h3>
+                <p>
+                    A internet teve origem em projetos de rede desenvolvidos a partir da década de <strong>1960</strong>.
+                    Um marco importante foi a <abbr title="Advanced Research Projects Agency Network">ARPANET</abbr>,
+                    criada nos Estados Unidos para permitir que computadores de diferentes instituições
+                    trocassem informações. O projeto demonstrou a possibilidade de comunicação entre redes
+                    independentes por meio da troca de pacotes de dados.
+                </p>
+                <p>
+                    Com o tempo, outros protocolos foram criados e adotados. Entre eles estão o
+                    <abbr title="Transmission Control Protocol">TCP</abbr>, o
+                    <abbr title="Internet Protocol">IP</abbr> e mais tarde o
+                    <abbr title="Hypertext Transfer Protocol">HTTP</abbr>. Essa evolução permitiu que
+                    universidades, empresas e pessoas em todo o mundo se conectassem, dando origem à rede
+                    mundial que conhecemos como internet.
+                </p>
+
+                <h3>Como o HTML surgiu</h3>
+                <p>
+                    O <strong>HTML</strong>, ou <i>HyperText Markup Language</i>, foi criado por
+                    <u>Tim Berners-Lee</u> no início da década de 1990. Ele desenvolveu o HTML para organizar
+                    e vincular documentos científicos por meio de links, utilizando o conceito de hipertexto.
+                </p>
+                <p>
+                    Em 1991, o HTML começou a ser usado na <abbr title="World Wide Web">World Wide Web</abbr>,
+                    criada por Tim Berners-Lee no CERN. Desde então, o HTML passou por várias versões e evoluiu
+                    até o <mark>HTML 5</mark>, que oferece recursos para estruturação moderna de páginas,
+                    imagens, vídeos, áudio, formulários, gráficos e conteúdos acessíveis.
+                </p>
+                <blockquote cite="https://www.w3.org/History.html">
+                    “A World Wide Web nasceu da ideia de permitir que documentos fossem relacionados e
+                    consultados por meio de links.”
+                </blockquote>
+            </section>
+
+            <section id="conteudo">
+                <h2>Conteúdo: tags e explicações</h2>
+
+                <h3>Estrutura básica do documento</h3>
+                <dl>
+                    <dt><code>&lt;!DOCTYPE html&gt;</code></dt>
+                    <dd>Informa ao navegador que o documento usa HTML 5.</dd>
+
+                    <dt><code>&lt;html&gt;</code></dt>
+                    <dd>Elemento raiz que contém todo o conteúdo da página.</dd>
+
+                    <dt><code>&lt;head&gt;</code></dt>
+                    <dd>Contém metadados, título e outras informações não exibidas diretamente no corpo.</dd>
+
+                    <dt><code>&lt;meta&gt;</code></dt>
+                    <dd>Define metadados, como o conjunto de caracteres e a descrição da página.</dd>
+
+                    <dt><code>&lt;title&gt;</code></dt>
+                    <dd>Define o nome exibido na aba do navegador.</dd>
+
+                    <dt><code>&lt;body&gt;</code></dt>
+                    <dd>Contém todo o conteúdo visível da página.</dd>
+                </dl>
+
+                <h3>Estrutura semântica</h3>
+                <dl>
+                    <dt><code>&lt;header&gt;</code></dt>
+                    <dd>Representa o cabeçalho de uma página ou seção.</dd>
+
+                    <dt><code>&lt;nav&gt;</code></dt>
+                    <dd>Define uma área de navegação com links.</dd>
+
+                    <dt><code>&lt;main&gt;</code></dt>
+                    <dd>Delimita o conteúdo principal da página.</dd>
+
+                    <dt><code>&lt;article&gt;</code></dt>
+                    <dd>Representa um conteúdo independente, como uma notícia ou postagem.</dd>
+
+                    <dt><code>&lt;section&gt;</code></dt>
+                    <dd>Organiza o conteúdo em seções relacionadas.</dd>
+
+                    <dt><code>&lt;aside&gt;</code></dt>
+                    <dd>Contém conteúdo complementar ao conteúdo principal.</dd>
+
+                    <dt><code>&lt;footer&gt;</code></dt>
+                    <dd>Representa o rodapé de uma página ou seção.</dd>
+                </dl>
+
+                <h3>Títulos e textos</h3>
+                <p><code>&lt;h1&gt;</code> até <code>&lt;h6&gt;</code> representam títulos em ordem de importância.</p>
+                <p><code>&lt;p&gt;</code> representa um parágrafo de texto.</p>
+                <p><code>&lt;hr&gt;</code> cria uma divisão visual entre partes do conteúdo.</p>
+                <p><code>&lt;small&gt;</code> indica texto secundário ou de menor destaque.</p>
+                <p><code>&lt;strong&gt;</code> indica <strong>importância forte</strong>.</p>
+                <p><code>&lt;b&gt;</code> aplica destaque visual em <b>negrito</b>.</p>
+                <p><code>&lt;em&gt;</code> indica <em>ênfase</em> no texto.</p>
+                <p><code>&lt;i&gt;</code> representa texto em <i>itálico</i>, como uma palavra estrangeira.</p>
+                <p><code>&lt;u&gt;</code> aplica <u>sublinhado</u> ao texto.</p>
+                <p><code>&lt;mark&gt;</code> <mark>realça um trecho</mark> como informação marcada.</p>
+                <p><code>&lt;sup&gt;</code> cria texto sobrescrito, como 2<sup>10</sup>.</p>
+                <p><code>&lt;sub&gt;</code> cria texto subscrito, como H<sub>2</sub>O.</p>
+                <p><code>&lt;br&gt;</code> força uma quebra de linha.</p>
+
+                <h3>Citações e informações</h3>
+                <p><code>&lt;blockquote&gt;</code> representa uma citação longa:</p>
+                <blockquote cite="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
+                    HTML é a linguagem usada para estruturar o conteúdo de uma página web.
+                </blockquote>
+                <p>
+                    <code>&lt;q&gt;</code> representa uma citação curta: <q>Conhecimento gera novas possibilidades.</q>
+                </p>
+                <p>
+                    <code>&lt;cite&gt;</code> indica o título de uma obra: <cite>HTML e CSS: Design and Build Websites</cite>.
+                </p>
+                <p>
+                    <code>&lt;abbr&gt;</code> indica uma abreviação, como
+                    <abbr title="HyperText Markup Language">HTML</abbr>.
+                </p>
+                <p>
+                    <code>&lt;address&gt;</code> informa dados de contato:
+                </p>
+                <address>
+                    Curso de Desenvolvimento Full Stack<br>
+                    Contato pelo site oficial do curso
+                </address>
+                <p><code>&lt;time&gt;</code> representa uma data ou hora: <time datetime="2026-12-11">11 de dezembro de 2026</time>.</p>
+
+                <h3>Links e imagens</h3>
+                <p>
+                    A tag <code>&lt;a&gt;</code> cria um <a href="#topo">link interno para o topo da página</a>.
+                    O atributo <code>href</code> indica o destino e <code>target="_blank"</code> pode abrir o
+                    endereço em outra aba.
+                </p>
+                <p>
+                    A tag <code>&lt;img&gt;</code> insere uma imagem. Ela deve usar <code>src</code> para o
+                    caminho do arquivo e <code>alt</code> para uma descrição alternativa.
+                </p>
+                <figure>
+                    <img src="https://www.w3.org/html/logo/badge/html5-badge-h-solo.png"
+                         alt="Logotipo oficial do HTML 5"
+                         width="128"
+                         height="128">
+                    <figcaption>Exemplo da tag &lt;figure&gt; com uma imagem e uma legenda em &lt;figcaption&gt;.</figcaption>
+                </figure>
+
+                <h3>Listas</h3>
+                <p>A tag <code>&lt;ul&gt;</code> cria uma lista não ordenada:</p>
+                <ul>
+                    <li>HTML para estrutura</li>
+                    <li>CSS para apresentação</li>
+                    <li>JavaScript para comportamento</li>
+                </ul>
+
+                <p>A tag <code>&lt;ol&gt;</code> cria uma lista ordenada:</p>
+                <ol>
+                    <li>Aprender a estrutura básica</li>
+                    <li>Praticar as tags semânticas</li>
+                    <li>Criar páginas completas</li>
+                </ol>
+
+                <p>A tag <code>&lt;dl&gt;</code> cria uma lista de descrição, com <code>&lt;dt&gt;</code> para termos e <code>&lt;dd&gt;</code> para definições.</p>
+
+                <h3>Tabelas</h3>
+                <p>Uma tabela pode ser criada com <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code> e <code>&lt;tfoot&gt;</code>.</p>
+                <table border="1">
+                    <caption>Tecnologias fundamentais da web</caption>
+                    <thead>
+                        <tr>
+                            <th>Tecnologia</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>Estrutura</td>
+                        </tr>
+                        <tr>
+                            <td>CSS</td>
+                            <td>Estilo</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">HTML é a base da estrutura da página.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <h3>Formulários</h3>
+                <p>
+                    A tag <code>&lt;form&gt;</code> agrupa campos. <code>&lt;label&gt;</code> identifica um campo,
+                    <code>&lt;input&gt;</code> recebe dados e <code>&lt;button&gt;</code> executa uma ação.
+                    Exemplos de tags completas do HTML podem ser estudados nos links de referência.
+                </p>
+                <form action="#" method="get">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                    <label for="nivel">Seu nível em HTML:</label>
+                    <select id="nivel" name="nivel">
+                        <option value="iniciante">Iniciante</option>
+                        <option value="intermediario">Intermediário</option>
+                        <option value="avancado">Avançado</option>
+                    </select>
+
+                    <textarea name="comentario" rows="3" cols="40" placeholder="Escreva um comentário"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+
+                <h3>Código e detalhes adicionais</h3>
+                <p>A tag <code>&lt;code&gt;</code> representa um trecho de código.</p>
+                <pre><code>&lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+&lt;p&gt;Minha primeira página HTML.&lt;/p&gt;</code></pre>
+
+                <details>
+                    <summary>Dicas para continuar aprendendo HTML</summary>
+                    <p>
+                        Pratique criando uma página para cada tag, valide o código no validador oficial,
+                        use nomes claros para os elementos e preste atenção na semântica.
+                    </p>
+                </details>
+            </section>
+
+            <section id="conclusao">
+                <h2>Conclusão</h2>
+                <p>
+                    Neste estudo, vimos como a internet surgiu a partir da comunicação entre redes e como o HTML
+                    foi criado para estruturar e conectar documentos na World Wide Web. Também conhecemos
+                    elementos de estrutura, semântica, texto, links, imagens, listas, tabelas e formulários.
+                </p>
+                <p>
+                    O HTML é a <strong>base de toda página web</strong>. Ele organiza o conteúdo e informa ao
+                    navegador a função de cada parte do documento. Dominar essas tags é o primeiro passo para
+                    criar páginas acessíveis, bem estruturadas e prontas para receber CSS e JavaScript.
+                </p>
+            </section>
+
+            <section id="referencias">
+                <h2>Referências para estudar HTML</h2>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs - HTML</a></li>
+                    <li><a href="https://www.w3.org/html/" target="_blank" rel="noopener noreferrer">W3C - HTML</a></li>
+                    <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools - HTML Tutorial</a></li>
+                    <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener noreferrer">MDN - Estruturação de conteúdo</a></li>
+                    <li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">Validador HTML do W3C</a></li>
+                    <li><a href="https://dio.me/" target="_blank" rel="noopener noreferrer">DIO - Plataforma de cursos</a></li>
+                </ul>
+            </section>
+        </article>
+
+        <aside>
+            <h2>Resumo rápido</h2>
+            <p><strong>HTML:</strong> estrutura o conteúdo.</p>
+            <p><strong>CSS:</strong> estiliza o conteúdo.</p>
+            <p><strong>JavaScript:</strong> adiciona comportamento e interatividade.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Estudo desenvolvido em HTML 5.</p>
+        <p><a href="#topo">Voltar ao início</a></p>
+    </footer>
+</body>
+</html>
