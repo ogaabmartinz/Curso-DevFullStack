@@ -1,0 +1,17 @@
+{
+  "name": "primeiro-projeto",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "gabriel",
+  "type": "commonjs",
+  "main": "server.ts",
+  "scripts": {
+    "start": "node --env-file=.env --import=tsx --watch ./src/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
